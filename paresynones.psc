@@ -15,7 +15,7 @@ Algoritmo ParesYNones
 			
             Escribir "Tu sacaste: ", jugador
             Escribir "La maquina saco: ", maquina
-            Escribir "La suma es: ", suma
+            Escribir "La suma es: ", suma.
 			
             Si suma MOD 2 = 0 Entonces
                 Escribir "La suma es PAR"
