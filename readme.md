@@ -29,7 +29,3 @@ Algoritmo ArrayPrincipal
         Escribir MiArray[i]
     FinPara
 FinAlgoritmo
-
-
-
-
